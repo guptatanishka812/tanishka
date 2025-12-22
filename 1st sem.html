@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Elite Events | Event Planner Catalog</title>
+
+<style>
+:root{
+    --brown:#4e342e;
+    --dark-brown:#3b2621;
+    --cream:#faf6f0;
+    --accent:#c8a165;
+}
+
+body{
+    font-family:"Poppins", Arial, sans-serif;
+    margin:0;
+    background:var(--cream);
+    color:#333;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg, var(--dark-brown), var(--brown));
+    color:#fdf6ee;
+    text-align:center;
+    padding:45px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:15px;
+    opacity:0.9;
+}
+
+/* Section */
+section{
+    padding:55px 35px;
+}
+
+h2{
+    text-align:center;
+    color:var(--brown);
+    font-size:30px;
+    margin-bottom:40px;
+}
+
+h2::after{
+    content:"";
+    width:80px;
+    height:3px;
+    background:var(--accent);
+    display:block;
+    margin:12px auto 0;
+}
+
+/* Grid */
+.catalog, .reviews{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(270px, 1fr));
+    gap:35px;
+}
+
+/* Cards */
+.card, .review-card, .contact-box{
+    background:white;
+    border-radius:16px;
+    box-shadow:0 12px 28px rgba(78,52,46,0.18);
+    transition:0.45s;
+}
+
+.card:hover, .review-card:hover, .contact-box:hover{
+    transform:translateY(-6px);
+}
+
+/* Images */
+.card img{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+    border-radius:16px 16px 0 0;
+}
+
+/* Content */
+.card-content, .review-content, .contact-content{
+    padding:22px;
+    text-align:center;
+}
+
+.card h3{
+    color:var(--dark-brown);
+    font-size:22px;
+}
+
+.card p{
+    font-size:14.5px;
+    color:#555;
+}
+
+/* Price */
+.price{
+    font-weight:600;
+    color:var(--accent);
+    margin-top:10px;
+}
+
+/* Rating Tab */
+.rating-tab{
+    display:inline-block;
+    background:var(--accent);
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:10px;
+}
+
+/* Stars */
+.stars{
+    color:var(--accent);
+    font-size:18px;
+    margin:6px 0;
+}
+
+/* Reviewer name */
+.review-name{
+    margin-top:12px;
+    font-weight:600;
+    color:var(--brown);
+    font-size:14px;
+}
+
+/* Contact */
+.contact-box{
+    max-width:600px;
+    margin:0 auto;
+}
+
+.contact-content p{
+    font-size:16px;
+    margin:12px 0;
+}
+
+.contact-content span{
+    color:var(--brown);
+    font-weight:600;
+}
+
+/* Footer */
+footer{
+    background:var(--dark-brown);
+    color:#e6dcd0;
+    text-align:center;
+    padding:22px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Elite Events</h1>
+    <p>Your Dream Event, Our Responsibility</p>
+</header>
+
+<!-- SERVICES -->
+<section>
+<h2>Our Event Services</h2>
+<div class="catalog">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Wedding Planning</h3>
+<p>Theme décor, catering, photography & venue coordination.</p>
+<p class="price">Starting at ₹6,50,000</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1602631985686-1bb0e6a8696e?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Birthday Parties</h3>
+<p>Elegant decoration, cakes & entertainment.</p>
+<p class="price">Starting at ₹1,15,000</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Corporate Events</h3>
+<p>Professional launches, seminars & branding.</p>
+<p class="price">Starting at ₹90,000</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>College Events</h3>
+<p>Fests, concerts, sound & lighting.</p>
+<p class="price">Starting at ₹1,30,000</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section>
+<h2>Client Reviews</h2>
+
+<div class="reviews">
+
+<div class="review-card">
+<div class="review-content">
+<div class="rating-tab">Wedding • 5.0/5</div>
+<div class="stars">★★★★★</div>
+<p>Elite Events handled our wedding beautifully. Every detail was elegant.</p>
+<div class="review-name">— Neha Verma, Delhi</div>
+</div>
+</div>
+
+<div class="review-card">
+<div class="review-content">
+<div class="rating-tab">Birthday • 4.8/5</div>
+<div class="stars">★★★★☆</div>
+<p>Birthday party setup was classy and well managed.</p>
+<div class="review-name">— Rahul Khanna, Jaipur</div>
+</div>
+</div>
+
+<div class="review-card">
+<div class="review-content">
+<div class="rating-tab">Corporate • 5.0/5</div>
+<div class="stars">★★★★★</div>
+<p>Our product launch was smooth and professional.</p>
+<div class="review-name">— Amit Malhotra, Bengaluru</div>
+</div>
+</div>
+
+<div class="review-card">
+<div class="review-content">
+<div class="rating-tab">College • 4.9/5</div>
+<div class="stars">★★★★★</div>
+<p>Excellent stage, sound and lighting for college fest.</p>
+<div class="review-name">— Priya Singh, Lucknow</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact Us</h2>
+
+<div class="contact-box">
+<div class="contact-content">
+<p><span>Phone:</span> +91 98765 43210</p>
+<p><span>Email:</span> eliteevents@gmail.com</p>
+<p><span>Location:</span> Jankipuram;SECTOR-I, Lucknow, India</p>
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>© Elite Events | Timeless Celebrations</p>
+</footer>
+
+</body>
+</html>
